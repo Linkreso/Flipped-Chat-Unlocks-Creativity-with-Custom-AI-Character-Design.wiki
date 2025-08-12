@@ -1,3 +1,7 @@
+
+<img width="1024" height="533" alt="image" src="https://github.com/user-attachments/assets/099f23d1-05c4-42f7-bd65-4b834ff98606" />
+
+
 Achieving high-quality printing results requires careful attention to stock selection, image and text resolution, and printer settings. Partnering with a print shop allows you to take advantage of professional equipment and expertise for your projects. Print shops can produce flyers, brochures, business cards, books, banners, and other printed materials. Here are a few techniques and tips for high-quality results:
 
 ## Design High-Quality Print Media
